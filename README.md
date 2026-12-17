@@ -2,24 +2,24 @@
 
 Repository: web-10; branch: part-0017.
 
-Sitemap main commit: `3d975bac34eb3a72ee095b6fe6bca7399162e4e1`.
+Sitemap main commit: `79b7437ef7c6443eed0164f8247e27b59fcfee15`.
 
 These counts describe this run. Previously successful pages are retained.
 
 | Metric | Value |
 |---|---:|
 | Assigned URLs | 1646 |
-| Processed | 1 |
-| Successful | 0 |
-| Failed | 1 |
-| Already successful / skipped | 1645 |
+| Processed | 1646 |
+| Successful | 1644 |
+| Failed | 2 |
+| Already successful / skipped | 0 |
 | Pages no longer in sitemap | 0 |
-| Successful pages in current sitemap | 1645 |
-| Started (UTC) | 2026-12-16T02:23:59.4630336Z |
-| Finished (UTC) | 2026-12-16T02:24:06.5311259Z |
-| Duration | 00:00:07.0680923 |
-| Download bytes | 33087 |
-| Upload bytes | 4653 |
+| Successful pages in current sitemap | 1644 |
+| Started (UTC) | 2026-12-17T04:29:09.0554570Z |
+| Finished (UTC) | 2026-12-17T04:37:01.9375966Z |
+| Duration | 00:07:52.8821396 |
+| Download bytes | 43991434 |
+| Upload bytes | 2124236 |
 
 Traffic counters cover the HTTP transport used for requests, including redirects and challenge requests; they exclude Git transfers.
 
@@ -27,11 +27,11 @@ Traffic counters cover the HTTP transport used for requests, including redirects
 
 | HTTP status / error category | Count |
 |---|---:|
-| HTTP 404 / HTTP 404 | 1 |
+| HTTP 404 / HTTP 404 | 2 |
 
 ## Most frequent error
 
-HTTP 404 / HTTP 404 — 1 requests.
+HTTP 404 / HTTP 404 — 2 requests.
 
 Example URL: <code>https://www.csfd.cz/film/657511-erbe-osterreich/1552910-burgen-und-schlosser-in-osterreich-vom-weinviertel-nach-tschechien/prehled/</code>
 
